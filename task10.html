@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScirpt Window Navigator</title>
+  </head>
+  <body>
+    <h1>The Navigator Object</h1>
+    <p>The navigator object contains information about the visitor's browser.</p>
+    <p id="output"></p>
+    <script>
+      document.getElementById("output").innerHTML =
+        "Navigator.cookieEnabled is;- " + navigator.cookieEnabled+"<br>"+
+        "Navigator Language is:-"+      navigator.language+"<br>"+
+        "Navigator Online:-"+navigator.onLine+"<br>"+
+        "Navigator appName:-"+navigator.appName+"<br>"+
+        "Navigator appCodeName is:-"+navigator.appCodeName+"<br>"+
+        "Navigator product  is:-"+navigator.product+"<br>"+
+        "Navigator appversion :-"+navigator.appVersion+"<br>"+
+        "Navigator userAget :-"+navigator.userAgent+"<br>"+
+        "Navigator platform:-"+navigator.platform+"<br>"+
+        "Navigator javaEnabled:-"+navigator.javaEnabled();
+    </script>
+  </body>
+</html>

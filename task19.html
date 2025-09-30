@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScirpt Window Cookies</title>
+</head>
+<body>
+    <h1>JavaScirpt Window Cookies</h1>
+    <p id="output"></p>
+    <script>
+       const xyz= document.cookie = "username=John Doe; expires=Thu, 18 Dec 2013 12:00:00 UTC";
+       let abc=document.cookie = "username=John Doe";
+       let dec=document.cookie = "username=John Doe; expires=Thu, 18 Dec 2013 12:00:00 UTC; path=/https://www.w3schools.com/js/js_cookies.asp";
+       document.getElementById("output").innerHTML=abc+"<br>"+xyz+"<br>"+dec;
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScirpt Pops Alert Prompt</title>
+  </head>
+  <body>
+    <button onclick="myFunction()">Try it</button>
+
+    <p id="output"></p>
+
+    <script>
+      function myFunction() {
+        let text;
+        let person = prompt("Please enter your name:", "ronak");
+        if (person == null || person == "") {
+          text = "User cancelled the prompt.";
+        } else {
+          text = "Hello " + person +"<br>"+ "! How are you today?";
+        }
+        document.getElementById("output").innerHTML = text;
+      }
+    </script>
+  </body>
+</html>

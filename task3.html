@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScirpt Window Object</title>
+  </head>
+  <body>
+    <h2>The moveTo() Method</h2>
+
+    <p>Open "myWindow" and move it to the position 500 x 100:</p>
+
+    <button onclick="openWin()">Open</button>
+    <button onclick="moveWin()">Move </button>
+
+    <script>
+      let myWindow;
+
+      function openWin() {
+        myWindow = window.open("", "", "width=400, height=200");
+      }
+
+      function moveWin() {
+        myWindow.moveTo(500, 100);
+      }
+    </script>
+  </body>
+</html>

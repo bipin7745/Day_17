@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScirpt Window Object</title>
+</head>
+<body>
+    <h1>JavaScirpt Window Object</h1>
+    <p>The Open() Method</p>
+    <p>Click the button to open a new Browser  window.</p>
+    <button onclick="Window_open()">Window_open</button>
+     <button onclick="Window_close()">Window_close</button>
+    <script>
+   let myWindow;
+        function Window_open()
+        {
+             myWindow=window.open("http://www.google.com/","_blank","height=300","width=200");
+        }
+         function Window_close()
+        {
+           myWindow= window.close();
+        }
+
+    </script>
+</body>
+</html>

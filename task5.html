@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScirpt Window Screen</title>
+  </head>
+  <body>
+    <h1>JavaScirpt Window Screen</h1>
+    <p id="output"></p>
+    <script>
+      document.getElementById("output").innerHTML =
+        "Screen Width:-" +
+        screen.width +
+        "<br>" +
+        "Screen Height:-" +
+        screen.height +
+        "<br>" +
+        "Available Screen Width: " +
+        screen.availWidth +
+        "<br>" +
+        "Available Screen Height: " +
+        screen.availHeight +
+        "<br>" +
+        "Screen Color Depth: " +
+        screen.colorDepth +
+        "<br>" +
+        "Screen Pixel Depth: " +
+        screen.pixelDepth;
+    </script>
+  </body>
+</html>

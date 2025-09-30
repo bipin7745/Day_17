@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScirpt Window Location</title>
+  </head>
+  <body>
+    <h1>JavaScirpt Window Location</h1>
+    <p id="output"></p>
+    <script>
+      document.getElementById("output").innerHTML =
+        "Page Location is :-" +
+        window.location.href +
+        "<br>" +
+        "Page hostname is:-" +
+        window.location.hostname +
+        "<br>" +
+        "Page Path is:- " +
+        window.location.pathname +
+        "<br>" +
+        "Page Protocol is:- " +
+        window.location.protocol +
+        "<br>" +
+        "port Number is:- " +
+        window.location.port ;
+    </script>
+  </body>
+</html>
